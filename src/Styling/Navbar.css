@@ -1,77 +1,375 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "poppins",sans-serif;
-}
-.navbar{
-    max-width: 1600px;
-    width: calc(100%-40px);
-    margin: 0 auto;
-    padding: 20px 60px;
+/* =========================
+   NAVBAR
+========================= */
 
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #ccc;
+.navbar {
+  width: 100%;
+  min-height: 72px;
+
+  padding: 0 5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #dad6cc;
+
+  background-color: #f7f5f0;
+
+  position: relative;
 }
+
+
+/* =========================
+   LOGO
+========================= */
+
+.Logo {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: 500;
+
+  color: #1b1b18;
+
+  white-space: nowrap;
+}
+
+
+/* =========================
+   DESKTOP NAV LINKS
+========================= */
 
 .nav-links {
-    display: flex;
-    gap: 35px;
+  display: flex;
+  align-items: center;
+
+  gap: 28px;
 }
 
 .nav-links a {
-    text-decoration: none;
-    color: #111;
+  color: #1b1b18;
+
+  font-size: 16px;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
 }
+
+.nav-links a:hover {
+  color: #777;
+}
+
+
+/* =========================
+   RIGHT SECTION
+========================= */
 
 .nav-right {
-    display: flex;
-    align-items: center;
-    gap: 20px;
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
 }
 
-.icon-btn {
-    background: none;
-    border: none;
-    padding: 0;
 
-    display: flex;
-    align-items: center;
-
-    font-size: 21px;
-    cursor: pointer;
-}
-
-/* Search */
+/* =========================
+   SEARCH BOX - DESKTOP
+========================= */
 
 .search-box {
-    width: 0;
-    opacity: 0;
-    overflow: hidden;
+  width: 210px;
 
-    border-bottom: 1px solid #111;
+  border-bottom: 1px solid #1b1b18;
 
-    transition:
-        width 0.35s ease,
-        opacity 0.25s ease;
-}
-
-.search-box.active {
-    width: 170px;
-    opacity: 1;
+  transition: width 0.3s ease;
 }
 
 .search-box input {
+  width: 100%;
+
+  padding: 8px 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  font-size: 13px;
+
+  color: #1b1b18;
+}
+
+.search-box input::placeholder {
+  color: #777;
+}
+
+
+/* =========================
+   ICON BUTTON
+========================= */
+
+.icon-btn {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color: #1b1b18;
+
+  font-size: 21px;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   MOBILE SEARCH
+========================= */
+
+.mobile-search {
+  display: none;
+}
+
+
+/* =========================
+   MOBILE MENU BUTTON
+========================= */
+
+.menu-btn {
+  display: none;
+}
+
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+.mobile-menu {
+  display: none;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .search-box {
     width: 170px;
+  }
 
-    border: none;
-    outline: none;
-    background: transparent;
+}
 
-    padding: 6px 0;
 
-    font-family: "Poppins", sans-serif;
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .navbar {
+
+    min-height: 64px;
+
+    padding: 0 20px;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: center;
+
+  }
+
+
+  /* Logo */
+
+  .Logo {
+    font-size: 22px;
+  }
+
+
+  /* Hide Desktop Links */
+
+  .nav-links {
+    display: none;
+  }
+
+
+  /* Right Icons */
+
+  .nav-right {
+
+    gap: 5px;
+
+    margin-left: auto;
+
+  }
+
+
+  /* Hide Desktop Search */
+
+  .search-box {
+    display: none;
+  }
+
+
+  /* Search Icon */
+
+  .search-btn {
+    display: none;
+  }
+
+
+  /* Hamburger */
+
+  .menu-btn {
+    display: flex;
+  }
+
+
+  /* =========================
+     MOBILE SEARCH
+  ========================= */
+
+  .mobile-search {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-top: 10px;
+  margin-bottom: 14px;
+
+  padding: 12px 15px;
+
+  border: 1px solid #dad6cc;
+  border-radius: 4px;
+
+  background-color: #fff;
+
+  order: 3;
+}
+
+.mobile-search svg {
+  flex-shrink: 0;
+
+  font-size: 19px;
+
+  color: #1b1b18;
+}
+
+.mobile-search input {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  font-size: 13px;
+
+  color: #1b1b18;
+}
+
+.mobile-search input::placeholder {
+  color: #777;
+}
+  /* =========================
+     MOBILE MENU
+  ========================= */
+
+  .mobile-menu {
+
+    width: 100%;
+
+    display: none;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding: 25px 0;
+
+    border-top: 1px solid #dad6cc;
+
+    order: 4;
+
+  }
+
+
+  .mobile-menu.active {
+
+    display: flex;
+
+  }
+
+
+  .mobile-menu a {
+
+    color: #1b1b18;
+
     font-size: 14px;
+
+    text-decoration: none;
+
+  }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 400px) {
+
+  .navbar {
+    margin-top: 10px;
+    padding: 0 16px;
+
+  }
+
+
+  .Logo {
+
+    font-size: 20px;
+
+  }
+
+
+  .nav-right {
+
+    gap: 2px;
+
+  }
+
+
+  .icon-btn {
+
+    width: 30px;
+    height: 30px;
+
+    font-size: 19px;
+
+  }
+
 }

@@ -1,9 +1,9 @@
-import React from 'react'
-
 function Women() {
   return (
-    <div><h1>Women's Collection</h1></div>
-  )
+    <section id="women" className="women-section">
+      <h1>Women's Collection</h1>
+    </section>
+  );
 }
 
-export default Women
+export default Women;
